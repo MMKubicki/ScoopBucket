@@ -22,10 +22,7 @@
             "KeyEcho"
         ]
     ],
-    "checkver": {
-        "url": "https://github.com/ZacharyL2/KeyEcho/releases/latest/download/latest.json",
-        "jsonpath": "$.version"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
